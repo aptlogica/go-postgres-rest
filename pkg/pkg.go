@@ -55,7 +55,7 @@ func NewDatabaseServiceWithInit(cfg *config.Config) (*DatabaseService, error) {
 		return nil, errors.New("config cannot be nil")
 	}
 
-	fmt.Println("Initializing database service...", cfg.Database.Driver, &cfg.Database)
+	fmt.Println("Initializing database service...", cfg.Database.Driver)
 
 	// 1️⃣ Database connection
 	factory := CreateConnectorFactory()
